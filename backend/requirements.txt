@@ -1,0 +1,47 @@
+# Web Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy>=2.0.25
+alembic>=1.13.1
+psycopg2-binary>=2.9.9
+asyncpg>=0.29.0
+
+# Redis
+redis>=5.0.1
+hiredis>=2.3.2
+
+# LLM & AI
+anthropic>=0.18.0
+openai>=1.12.0
+
+# Vector Database
+qdrant-client>=1.7.3
+
+# Data Validation
+pydantic>=2.6.0
+pydantic-settings>=2.1.0
+
+# Authentication
+pyjwt>=2.8.0
+passlib[bcrypt]>=1.7.4
+python-jose>=3.3.0
+
+# Testing
+pytest>=7.4.4
+pytest-asyncio>=0.23.3
+pytest-cov>=4.1.0
+httpx>=0.26.0
+faker>=22.6.0
+
+# Utilities
+python-dotenv>=1.0.1
+tenacity>=8.2.3
+loguru>=0.7.2
+
+# Development
+black>=24.1.1
+ruff>=0.2.0
+mypy>=1.8.0
